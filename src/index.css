@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  direction: rtl;
+  text-align: right;
+}
+
+body {
+  direction: rtl;
+}
+
+#root {
+  direction: rtl;
+}
